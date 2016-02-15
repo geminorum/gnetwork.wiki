@@ -1,6 +1,6 @@
 Available Shortcodes:
 
-#### From [[Shortcodes|Modules Shortcodes]]
+#### From [[Shortcodes Module|Modules Shortcodes]]
 - `[book]`: fallback for gEditorial Book Module, returns the content
 - `[person]`: fallback for gPeople, searches the term in given taxonomy of people
 - `[children]`: posttype child posts
@@ -18,7 +18,7 @@ Available Shortcodes:
 - `[qrcode]` : wrapper for [Google Chart Tools](https://developers.google.com/chart/infographics/docs/qr_codes)
 - `[search]`: converts into search link
 
-#### From [[Shortcodes|Modules Shortcodes]] Legacy
+#### From [[Shortcodes Module|Modules Shortcodes]] (Legacy)
 - `[pdf]`: wrapper for [PDFObject](http://pdfobject.com)
 - `[flash]`: wrapper for [SWFObject](https://github.com/swfobject/swfobject)
 - `[googlegroups]`: generates Google Groups subscription form
