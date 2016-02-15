@@ -1,26 +1,25 @@
 Available Shortcodes:
 
-#### From [[Shortcodes|Modules Shortcodes]] Module
-- `[children]`: posttype child posts
-- `[siblings]`: posttype childs of the parent post
-- `[back]`: generates various back-to links
-- `[iframe]`: wrapper for the html tag
-- `[email]`: converts into `mailto:` link and cloak the email address
-- `[tel]`: converts into `tel://` link
-- `[sms]`: converts into `sms://` link
-- `[bloginfo]`: wrapper for `bloginfo()` WordPress function
-- `[audio]`: overrides default WordPress shortcode wit more functionality
-- `[audio-go]`: jump link for the in-page audio player
-- `[ref]`, `[reflist]`: generates numbered footnotes
-- `[ref-m]`, `[reflist-m]`: links manual footnotes
-- `[qrcode]` : wrapper for [Google Chart Tools](https://developers.google.com/chart/infographics/docs/qr_codes)
-- `[search]`: converts into search link
-
-#### From [[Shortcodes|Modules Shortcodes]] Module (Legacy)
-- `[pdf]`: wrapper for [PDFObject](https://github.com/pipwerks/PDFObject)
-- `[flash]`: wrapper for [SWFObject](https://github.com/swfobject/swfobject)
-- `[googlegroups]`: generates Google Groups subscription form
-
-#### From [[Shortcodes|Modules Shortcodes]] Module (Fallbacks)
-- `[book]`: fallback for [gEditorial](http://geminorum.ir/wordpress/geditorial) [Book Module](https://github.com/geminorum/geditorial/wiki/Modules-Book), returns the content
-- `[person]`: fallback for [gPeople](http://geminorum.ir/wordpress/gpeople), searches the term in given taxonomy of people
+| Shortcode | Description | Example | From |
+| --------- | ----------- | ------- | ---- |
+| `[children]` | posttype child posts | `[children]` | [[Shortcodes|Modules Shortcodes]]
+| `[siblings]` | posttype childs of the parent post | `[siblings]` | [[Shortcodes|Modules Shortcodes]]
+| `[back]` | generates various back-to links | | [[Shortcodes|Modules Shortcodes]]
+| `[iframe]` | wrapper for the html tag | | [[Shortcodes|Modules Shortcodes]]
+| `[email]` | converts into `mailto:` link and cloak the email address | | [[Shortcodes|Modules Shortcodes]]
+| `[tel]` | converts into `tel://` link | | [[Shortcodes|Modules Shortcodes]]
+| `[sms]` | converts into `sms://` link | | [[Shortcodes|Modules Shortcodes]]
+| `[bloginfo]` | wrapper for `bloginfo()` WordPress function | | [[Shortcodes|Modules Shortcodes]]
+| `[audio]` | overrides default WordPress shortcode wit more functionality | | [[Shortcodes|Modules Shortcodes]]
+| `[audio-go]` | jump link for the in-page audio player | | [[Shortcodes|Modules Shortcodes]]
+| `[ref]` | generates numbered footnotes | | [[Shortcodes|Modules Shortcodes]]
+| `[reflist]` | generates numbered footnotes | | [[Shortcodes|Modules Shortcodes]]
+| `[ref-m]` | links manual footnotes | | [[Shortcodes|Modules Shortcodes]]
+| `[reflist-m]`| links manual footnotes | | [[Shortcodes|Modules Shortcodes]]
+| `[qrcode]` | wrapper for [Google Chart Tools](https://developers.google.com/chart/infographics/docs/qr_codes) | | [[Shortcodes|Modules Shortcodes]]
+| `[search]` | converts into search link | | [[Shortcodes|Modules Shortcodes]]
+| `[pdf]`|  wrapper for [PDFObject](https://github.com/pipwerks/PDFObject) | | [[Shortcodes|Modules Shortcodes]] (Legacy)
+| `[flash]`|  wrapper for [SWFObject](https://github.com/swfobject/swfobject) | | [[Shortcodes|Modules Shortcodes]] (Legacy)
+| `[googlegroups]`|  generates Google Groups subscription form | | [[Shortcodes|Modules Shortcodes]] (Legacy)
+| `[book]` | fallback for [gEditorial](http://geminorum.ir/wordpress/geditorial) [Book Module](https://github.com/geminorum/geditorial/wiki/Modules-Book), returns the content | | [[Shortcodes|Modules Shortcodes]] (Fallback)
+| `[person]` | fallback for [gPeople](http://geminorum.ir/wordpress/gpeople), searches the term in given taxonomy of people | | [[Shortcodes|Modules Shortcodes]] (Fallback)
