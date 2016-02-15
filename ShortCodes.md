@@ -1,8 +1,6 @@
 Available Shortcodes:
 
 #### From [[Shortcodes|Modules Shortcodes]] Module
-- `[book]`: fallback for gEditorial Book Module, returns the content
-- `[person]`: fallback for gPeople, searches the term in given taxonomy of people
 - `[children]`: posttype child posts
 - `[siblings]`: posttype childs of the parent post
 - `[back]`: generates various back-to links
@@ -23,3 +21,6 @@ Available Shortcodes:
 - `[flash]`: wrapper for [SWFObject](https://github.com/swfobject/swfobject)
 - `[googlegroups]`: generates Google Groups subscription form
 
+#### From [[Shortcodes|Modules Shortcodes]] Module (Fallbacks)
+- `[book]`: fallback for [gEditorial](http://geminorum.ir/wordpress/geditorial) [Book Module](https://github.com/geminorum/geditorial/wiki/Modules-Book), returns the content
+- `[person]`: fallback for [gPeople](http://geminorum.ir/wordpress/gpeople), searches the term in given taxonomy of people
