@@ -19,7 +19,7 @@ Available Shortcodes:
 - `[search]`: converts into search link
 
 #### From [[Shortcodes|Modules Shortcodes]] Module (Legacy)
-- `[pdf]`: wrapper for [PDFObject](http://pdfobject.com)
+- `[pdf]`: wrapper for [PDFObject](https://github.com/pipwerks/PDFObject)
 - `[flash]`: wrapper for [SWFObject](https://github.com/swfobject/swfobject)
 - `[googlegroups]`: generates Google Groups subscription form
 
