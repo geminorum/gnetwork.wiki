@@ -1,4 +1,4 @@
-### gNetwork shipped with these modules:
+[gNetwork](http://geminorum.ir/wordpress/gnetwork) shipped with these modules:
 
 #### [[Network|Modules Network]]
 
@@ -11,18 +11,14 @@
 * bulk change author from user to another by post types
 
 #### [[Shortcodes|Modules Shortcodes]]
-* Siblings
-* Children
-* Parent
+see [[ShortCodes]]
 
 #### [[Media|Modules Media]]
-* Image shortcode ([source](https://kovshenin.com/2012/native-image-sizing-on-the-fly-with-wordpress/))
 * Supporting extra mime types
 * Full URL on admin media management
 
 #### [[Code|Modules Code]]
-* Github Readme
-* Github widget
+see [[ShortCodes]]
 
 #### [[BuddyPress|Modules BuddyPress]]
 * Simple honey pot on BuddyPress registration page
@@ -49,6 +45,4 @@ Mainly for using on Menus, Cached pages and Emails
 * filters for adding links by other plugins
 
 #### [[Typography|Modules Typography]]
-* `[three-asterisks]`
-* `[ltr]`
-* `[wiki]`
+see [[ShortCodes]]
