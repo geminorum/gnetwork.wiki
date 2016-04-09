@@ -4,6 +4,8 @@ Available Shortcodes:
 | --------- | ----------- | ------- | ---- |
 | `[children]` | posttype child posts | `[children]` | [[Shortcodes|Modules Shortcodes]]
 | `[siblings]` | posttype childs of the parent post | `[siblings]` | [[Shortcodes|Modules Shortcodes]]
+| `[in-term]` | all posts associated with the term | `[in-term tax="category" slug="ungategorized" order="menu_order" /]` | [[Shortcodes|Modules Shortcodes]]
+| `[all-terms]` | all terms form public taxonomies associated with the post | `[all-terms]` | [[Shortcodes|Modules Shortcodes]]
 | `[back]` | generates various back-to links | | [[Shortcodes|Modules Shortcodes]]
 | `[iframe]` | wrapper for the html tag | | [[Shortcodes|Modules Shortcodes]]
 | `[email]` | converts into `mailto:` link and cloak the email address | | [[Shortcodes|Modules Shortcodes]]
